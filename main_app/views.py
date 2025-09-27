@@ -6,8 +6,26 @@ from django.shortcuts import render
 
 from django.http import HttpResponse
 
+
 def home(request):
-    return HttpResponse('<h1>Hello ᓚᘏᗢ</h1>')
+    return render(request, 'home.html')
+
 
 def about(request):
-    return HttpResponse("<h1>Hello my name is Landy, I'm a junior programmer</h1>")
+    return render(request, 'about.html')
+
+
+def dresses(request):
+    return render(request, 'dresses.html')
+
+
+def cats(request):
+    return render(request, 'cats.html')
+
+
+def cakes(request):
+    return render(request, 'cakes.html')
+
+
+def cookies(request):
+    return render(request, 'cookies.html')
